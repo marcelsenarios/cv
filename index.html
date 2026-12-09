@@ -1,308 +1,451 @@
 <!doctype html>
-<html lang="pt-br">
+<html lang="pt-BR">
 
 <head>
-    <!-- Required meta tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-+0n0xVW2eSR5OomGNYDnhzAbDsOXxcvSN1TPprVMTNDbiYZCxYbOOl7+AMvyTG2x" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <title>Carlos Marcel Sena Rios</title>
+    <meta name="description"
+        content="Curriculo de Carlos Marcel Sena Rios, desenvolvedor full stack senior com experiencia em Node.js, TypeScript, PHP, React, arquitetura, cloud e lideranca tecnica.">
+    <title>Carlos Marcel Sena Rios | Desenvolvedor Full Stack Senior</title>
     <style>
+        :root {
+            --ink: #20242a;
+            --muted: #5f6874;
+            --line: #d9dee5;
+            --panel: #f6f8fa;
+            --accent: #0f766e;
+            --accent-dark: #115e59;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
         body {
-            color: #555;
-        }
-
-        .progress {
-            height: 0.2rem;
-            margin-bottom: 15px;
-        }
-
-        .progress-bar {
-            background-color: #888;
+            margin: 0;
+            color: var(--ink);
+            background: #eef2f5;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 16px;
+            line-height: 1.55;
         }
 
         a {
+            color: var(--accent-dark);
             text-decoration: none;
-            color: #555;
         }
 
-        .sociais {
-            line-height: 1.8rem;
-            margin-bottom: 10px;
+        a:hover {
+            text-decoration: underline;
         }
 
+        .page {
+            max-width: 1120px;
+            min-height: 100vh;
+            margin: 0 auto;
+            background: #fff;
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1.35fr 0.65fr;
+            gap: 32px;
+            padding: 40px 44px 30px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        h1,
+        h2,
+        h3,
         p {
-            margin-bottom: 0.5rem;
+            margin-top: 0;
         }
 
-        .experiencias div {
+        h1 {
+            margin-bottom: 8px;
+            font-size: 36px;
+            line-height: 1.1;
+        }
+
+        .role {
+            margin-bottom: 14px;
+            color: var(--accent-dark);
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .summary {
+            max-width: 760px;
+            margin-bottom: 0;
+            color: #333942;
+        }
+
+        .contact {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .contact li {
+            margin-bottom: 8px;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 0.72fr 1.28fr;
+            gap: 34px;
+            padding: 34px 44px 44px;
+        }
+
+        aside,
+        main {
+            min-width: 0;
+        }
+
+        section {
             margin-bottom: 30px;
+        }
+
+        h2 {
+            margin-bottom: 14px;
+            padding-bottom: 7px;
+            border-bottom: 1px solid var(--line);
+            color: var(--accent-dark);
+            font-size: 17px;
+            letter-spacing: 0;
+            text-transform: uppercase;
+        }
+
+        h3 {
+            margin-bottom: 4px;
+            font-size: 20px;
+        }
+
+        .item {
+            margin-bottom: 26px;
+        }
+
+        .item:last-child,
+        section:last-child {
+            margin-bottom: 0;
+        }
+
+        .meta {
+            margin-bottom: 10px;
+            color: var(--muted);
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 7px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .skills li {
+            margin: 0;
+            padding: 6px 9px;
+            border: 1px solid #cfd8df;
+            border-radius: 6px;
+            background: var(--panel);
+            color: #2f3741;
+            font-size: 13px;
+        }
+
+        .compact-list {
+            padding-left: 18px;
+        }
+
+        .compact-list li {
+            margin-bottom: 8px;
+        }
+
+        .note {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        @media (max-width: 820px) {
+
+            .hero,
+            .content {
+                grid-template-columns: 1fr;
+                padding-left: 24px;
+                padding-right: 24px;
+            }
+
+            h1 {
+                font-size: 30px;
+            }
+        }
+
+        @media print {
+            body {
+                background: #fff;
+                font-size: 12px;
+                line-height: 1.35;
+            }
+
+            .page {
+                max-width: none;
+            }
+
+            .hero {
+                grid-template-columns: 1.2fr 0.8fr;
+                gap: 20px;
+                padding: 18px 18px 12px;
+            }
+
+            .content {
+                grid-template-columns: 0.7fr 1.3fr;
+                gap: 22px;
+                padding: 16px 18px 18px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+
+            h2 {
+                margin-bottom: 8px;
+                font-size: 12px;
+            }
+
+            h3 {
+                font-size: 15px;
+            }
+
+            section,
+            .item {
+                break-inside: avoid;
+                margin-bottom: 16px;
+            }
+
+            a {
+                color: inherit;
+            }
         }
     </style>
 </head>
 
 <body>
-
-    <br>
-    <div class="container">
-        <div class="row">
-            <div class="col-12">
-                <div>
-                    <h1>Carlos Marcel Sena Rios</h1>
-                    <h6>Brasileiro (vivendo em São Paulo capital), nascido em junho de 1980, Casado, 3 filhos </h6>
-
-                    <p class="sociais">
-                        <i class="fas fa-envelope"></i> Email: marcelsenarios@gmail.com<br>
-                        <i class="fa-brands fa-whatsapp"></i> Telefone / WhatsApp: (11) 95161-1872<br>
-                        <i class="fab fa-linkedin"></i> <a
-                            href="https://linkedin.com/in/carlos-marcel/">https://linkedin.com/in/carlos-marcel</a><br>
-                        <i class="fab fa-github"></i> <a
-                            href="https://github.com/marcelsenarios">https://github.com/marcelsenarios</a>
-                    </p>
-                </div>
-                <hr>
-                <div>
-                    <h4>Sobre mim</h4>
-                    <p>Desde 2009 atuo como analista e desenvolvedor de sistemas voltado para web. Sempre trabalhei
-                        tanto no backend quanto no frontend.</p>
-                    <p>Estou em busca de novos desafios para minha carreria. Me mantenho atualizado através livros,
-                        blogs e fóruns técnicos, participando de meetups e bootcamps, além cursos é claro.</p>
-                    <p>Gosto muito de ler, assistir filmes e series, documentários, estudar música, ouvir podcast e
-                        claro curtir com meus filhos.</p>
-                </div>
-
-                <hr>
-
-                <div class="experiencias">
-                    <h3>Experiências</h3>
-                    <div>
-                        <h4><i class="fa-solid fa-terminal"></i> SNA - Sindicato Nacional dos Aeronautas </h4>
-                        <b>
-                            <i class="fa-solid fa-calendar-days"></i> (07/2023 - 05/2024) | Analista de Desenvolvimento
-                            fullstack <br>
-                            <i class="fa-solid fa-calendar-days"></i> (06/2024 - atual) | Coordenador de Desenvolvimento
-                        </b>
-                        <br><br>
-
-                        <p>&bull; Responsável pela liderança do departamento de TI, abrangendo tanto as áreas de
-                            desenvolvimento de software quanto infraestrutura.</p>
-
-                        <p>&bull; Condução de levantamento de requisitos junto aos stakeholders, garantindo o
-                            alinhamento entre as necessidades de negócios e a solução técnica.</p>
-
-                        <p>&bull; Planejamento e gerenciamento de equipe, com foco no desenvolvimento de novas
-                            funcionalidades, priorização de tarefas e entregas dentro do prazo e com qualidade.</p>
-
-                        <p>&bull; Definição de arquitetura de sistemas, assegurando escalabilidade, performance e
-                            segurança das soluções.</p>
-
-                        <p>&bull; Integração com empresas parceiras, garantindo a comunicação e o compartilhamento de
-                            dados com sistemas externos, além de garantir a compatibilidade e segurança nas integrações.
-                        </p>
-
-                        <p>&bull; Apoio técnico à equipe, orientando na resolução de problemas e aplicando boas práticas
-                            de desenvolvimento e infraestrutura.</p>
-                        <p><em>"Apesar do cargo de coordenador, por ser um time pquequeno, continuo atuando bastante
-                                como desenvolvedor, mão na massa mesmo."</em></p>
-                        <p>&bull; Desenvolvimento de novas funcionalidades e plugins do site institucional;</p>
-                        <p>&bull; Desenvolvimento de landing pages, formulários, APIs que gerenciam e integram sistemas
-                            externos, aplicativos hibridos;</p>
-                        <p>&bull; Gerenciamento e manutenção de banco de dados, servidores e plataformas de terceiros
-                        </p>
-                        <p><i class="fa-solid fa-code"></i> Principais tecnologias (linguagens, frameworks, banco de
-                            dados, etc) utilizadas:
-                            <br>Javascript / Typescript, HTML, CSS, PHP, AWS, Git, Docker, MySql, PostgreSql, MongoDb,
-                            NodeJS, Express, FastApi, Python, Lumen, AngurlarJS, Zend, WordPress, Flutter, ReactJs,
-                            NextJs, ReactNative
-                        </p>
-
-                    </div>
-                    <div>
-                        <h4><i class="fa-solid fa-terminal"></i> Olist</h4>
-                        <b><i class="fa-solid fa-calendar-days"></i> (12/2021 - 01/2023) | Analista de
-                            Programação</b><br><br>
-                        <p>&bull; Atuei como desenvolvedor fullstack em nos time de Growth e Aquisition, desenvolvendo
-                            novas funcionalidades, plugins, landing pages, formulários e APIs:</p>
-                        <p>&bull; Participei processo de migração do site e blog Olist para uma nova arquitetura (de
-                            WordPress para Strapi), com um novo layout e novas funcionalidades. </p>
-                        <p>&bull; Participação em cerimônias ágeis (Daily Standup, Sprint Planning, Sprint Review,
-                            Sprint Retrospective)</p>
-                        <p><i class="fa-solid fa-code"></i> Principais tecnologias (linguagens, frameworks, banco de
-                            dados, etc) utilizadas:
-                            <br>Javascript / Typescript, HTML, CSS, PHP, Docker, AWS, Git / Gitlab, CI/CD, Jira, MySql,
-                            PostgreSql, NodeJS, Express, WordPress, ReactJS, Strapi, NextJs, NestJs, GraphQL, Scrum,
-                            Kanban
-                        </p>
-                    </div>
-                    <div>
-                        <h4><i class="fa-solid fa-terminal"></i> BRQ Digital Solutions</h4>
-                        <b><i class="fa-solid fa-calendar-days"></i> (08/2019 - 12/2021) | Analista Pleno</b><br><br>
-                        Na BRQ atuei em três clientes / projetos diferentes:<br><br>
-
-                        <h6><u># Itaú - Squad Segurança da Informação (8 meses)</u></h6>
-                        <p>&bull; Manutenção e desenvolvimento de novas funcionalidades em um sistemas de segurança
-                            da informação que realizava o controle interno de acesso aos sistemas Itaú, atravé de
-                            plataformas da REDE SGSI e SGSI2;</p>
-                        <p>&bull; Gerenciamento de conectores de sistema Tivoli IBM;</p>
-                        <p>&bull; Criação de relatórios especificos e manutenção de relatórios existentes com
-                            pequenas rotinas e automações com Shell Script e escrita de Querys SQL alimentando
-                            Arquivos .txt, .xlsx e base de dados MySQL e Oracle DB;</p>
-                        <p>&bull; Participação em cerimônias ágeis (Daily Standup, Sprint Planning, Sprint Review,
-                            Sprint Retrospective)</p>
-                        <p><i class="fa-solid fa-code"></i> Principais tecnologias (linguagens, frameworks, banco de
-                            dados, etc) utilizadas: <br>
-                            PHP, Javascript, HTML, CSS, Jira, MySql, PostgreSql, SQL, Oracle, Java, ShellScript,
-                            Scrum, Kanban, Gmud, RTC</p>
-                        <br>
-
-                        <h6><u># Instituto Unibanco - Equipe de desenvolvimento (12 meses)</u></h6>
-                        <p>&bull; Desenvolvendo e manutenção de funcinalidades e plugins da plataforma de
-                            treinamentos do Instituto Unibanco</p>
-                        <p>&bull; Sistema de gerenciamento e integração de usuários, geração de relatórios</p>
-                        <p>&bull; Participação em cerimônias ágeis (Daily Standup, Sprint Planning, Sprint
-                            Review, Sprint Retrospective)</p>
-                        <p><i class="fa-solid fa-code"></i> Principais tecnologias (linguagens, frameworks, banco de
-                            dados, etc) utilizadas: <br>
-                            PHP, Moodle, Mustache, Twig, Javascript, NodeJs, jQuery, HTML, CSS, Jira, Azure,
-                            Docker, CI/CD, Git,
-                            C#, .NetCore, MySql, PostgreSql, Scrum, Kanban</p>
-                        <br>
-
-                        <h6><u># BTG Pactual - Time de frontend (7 meses)</u></h6>
-
-                        <p>&bull; Atuei como frontend no desenvolvimento do projeto SSQN, uma aplicação de
-                            cálculo e gerenciamento do imposto sobre serviços, pois o mesmo estava
-                            sofrendo alteração para cobrança do imposto caso o município do cliente e não
-                            mais do prestador de serviço.
-                        </p>
-                        <p>&bull; Participação em cerimônias ágeis (Daily Standup, Sprint Planning, Sprint
-                            Review, Sprint Retrospective)</p>
-                        <p><i class="fa-solid fa-code"></i> Principais tecnologias (linguagens, frameworks, banco de
-                            dados, etc) utilizadas:
-                            <br>
-                            Javascript, Typescript, ReactJS, NodeJs HTML, CSS, Scrum, Git
-                        </p>
-                    </div>
-                    <div>
-                        <h4><i class="fa-solid fa-terminal"></i> Graphis Comunicação Estratégica</h4>
-                        <b><i class="fa-solid fa-calendar-days"></i> (02/2013 - 07/2019) | Desenvolvedor full
-                            stack</b><br><br>
-
-                        <p>&bull; Atuei principalmente no desenvolvimento (backend e frontend, arquitetura e banco de
-                            dados),
-                            implantação e sustentação do portal de treinamento e-Sapiens. Esse portal de treinamento era
-                            utilizado pelas equipes de treinamento várias empresas farmaceuticas como: Sanofi, Ache,
-                            Medley, Novonordisk, Theraskin, MSD, entre outras, além de outras empresas de outros ramos.
-                            A plataforma era utilizada para treinar principalmente o time de força de vendas, mas também
-                            era desenvolvido plugins e novas funcionalidades pontuais como: Gestão de RH, Acompanhamento
-                            de PDI e PDCA, gerenciamento de relatórios, Formulários e Quizz especificos, pequenos games
-                            e aplicativos para eventos.</p>
-
-                        <p>&bull; Além da plataforma de treinamento, atuei no desenvolvimento de alguns sites, hotsites,
-                            landing pages, loja virtual, aplicativos e games mobile ( IOS, android e Windows Phone),
-                            game interativo para VR, cursos interativos e portais intranet. Realizava reuniões com
-                            clientes para levantamento de requisitos e planejamento de soluções.</p>
-
-                        <p><i class="fa-solid fa-code"></i> Principais tecnologias (linguagens, frameworks, banco de
-                            dados, etc) utilizadas: <br>
-                            PHP, MySql, HTML, CSS, Javascript, jQuery, Git, C#, .NET, Java, Phonegap, AngularJS,
-                            Angular+, NodeJs, React, Linux, ObjectiveC, Lua, Unity, Flash, Actionscipt,
-                            Corona, Laravel, LMS, IMS. Kanban</p>
-                    </div>
-                    <div>
-                        <h4><i class="fa-solid fa-terminal"></i> Logical Works</h4>
-                        <b><i class="fa-solid fa-calendar-days"></i> (09/2012 - 02/2013) | Analista Pleno</b><br><br>
-
-                        <p>&bull; Responsável pelo desenvolvimento e manutenção do sites institucionais e lojas virtuais
-                        </p>
-                        <p><i class="fa-solid fa-code"></i> Principais tecnologias (linguagens, frameworks, banco de
-                            dados, etc) utilizadas: <br>
-                            PHP, MySql, PostgreSql, HTML, CSS, Javascript, jQuery, Java, C#, .NET, Aws, Magento, Kohana,
-                            CodeIgniter, Prestashop, WordPress</p>
-                    </div>
-                    <div>
-                        <h4><i class="fa-solid fa-terminal"></i> Imagem Em Alta - Solucoes Iconograficas</h4>
-                        <b><i class="fa-solid fa-calendar-days"></i> (09/2009 - 07/2012) | Analista Pleno</b><br><br>
-
-                        <p>&bull; Atuei principalmente no desenvolvimento e manutenção do sites institucionais, lojas
-                            virtuais,
-                            portais de treinamento, sistemas de cadastro e gerenciamento de clientes e jogos</p>
-                        <p>&bull; Neste periodo desenvolvi uma loja virtual sem utilizar nenhum cms ou frameworks,
-                            utilizando apenas PHP, MySql, html, css, javascript e jquery, que ganhou um premio na Itália
-                        </p>
-                        <p><i class="fa-solid fa-code"></i> Principais tecnologias (linguagens, frameworks, banco de
-                            dados, etc) utilizadas: <br>
-                            PHP, MySql, HTML, CSS, Javascript, jQuery, Java, Phonegap, Flash, Actionscipt, Moodle,
-                            WordPress, Joomla, Magento, Drupal, Prestashop, Zend, LMS, IMS</p>
-
-                        (PHP, MySql, HTML, CSS, Javascript, jQuery, Moodle, Joomla, Prestashop, WordPress, Magento, C,
-                        Codeigniter, Cake, Flash, ActionScript)<br><br>
-                    </div>
-                </div>
-
-                <hr>
-
-                <div>
-                    <h4>Formação</h4>
-                    <p>
-                        <strong><i class="fa-solid fa-graduation-cap"></i> Licenciatura em Matemática</strong><br>
-                        Univesp - <em><small>(2017 - 2018)</small></em>
-                    </p>
-                    <p>
-                        <strong><i class="fa-solid fa-graduation-cap"></i> Pós Graduação em Engenharia Web</strong><br>
-                        Senac - <em><small>(2016)</small></em>
-                    </p>
-                    <p>
-                        <strong><i class="fa-solid fa-graduation-cap"></i> Análise e Desenvolvimento de
-                            Sistemas</strong><br>
-                        UniSant'Anna - Centro Universitário Sant'Anna - <em><small>(2009 - 2011)</small></em>
-                    </p>
-                    <p>
-                        <strong><i class="fa-solid fa-graduation-cap"></i> Técnico em Comunicação Visual</strong><br>
-                        ETECT Vila Formosa - <em><small>(2008 - 2009)</small></em>
-                    </p>
-                    <p>
-                        <strong><i class="fa-solid fa-graduation-cap"></i> Técnico em Informática</strong><br>
-                        ETEC Zona Leste - <em><small>(2005 - 2006)</small></em>
-                    </p>
-                </div>
-
-                <hr>
-
-                <div>
-                    <h4>Certificados e Treinamentos</h4>
-                    <p><i class="fa-solid fa-certificate"></i> Bootcamp Profissional AWS Cloud Computing - (XP Educação
-                        - 2023)</p>
-                    <p><i class="fa-solid fa-certificate"></i> Bootcamp Profissional DevOps - (XP Educação - 2023)</p>
-                    <p><i class="fa-solid fa-certificate"></i> Bootcamp Desenvolvedor Tech PAN (Java, Angular) - (IGTI -
-                        2021)</p>
-                    <p><i class="fa-solid fa-certificate"></i> Bootcamp Desenvolvedor(a) Front-End - (IGTI - 2021)</p>
-                    <p><i class="fa-solid fa-certificate"></i> Bootcamp Desenvolvedor(a) React - (IGTI - 2021)</p>
-                    <p><i class="fa-solid fa-certificate"></i> Bootcamp Arquiteto de Software - (IGTI - 2020)</p>
-                    <p><i class="fa-solid fa-certificate"></i> Bootcamp Online - Desenvolvedor Salesforce - (IGTI -
-                        2020)</p>
-                    <p><i class="fa-solid fa-certificate"></i> DevOps Essentials Professional Certificate (DEPC) -
-                        (CERTPROF - 2020)</p>
-                    <p><i class="fa-solid fa-certificate"></i> Profissional de Privacidade de Dados (LGPD) - (TIEXAMES -
-                        2020)</p>
-                    <p><i class="fa-solid fa-certificate"></i> Scrum Foundation (DEPC) - (CERTPROF - 2020)</p>
-                    <p><i class="fa-solid fa-certificate"></i> Desenvolvedor PHP Erudito - (ALURA - 2018)</p>
-                    <p><i class="fa-solid fa-certificate"></i> Formação Front-End - (ALURA - 2018)</p>
-                    <p><i class="fa-solid fa-certificate"></i> HTML para Desenvolvedores - (IMPACTA - 2015)</p>
-                    <p><i class="fa-solid fa-certificate"></i> iOS Developer - (IMPACTA - 2014)</p>
-                </div>
-                <br>
+    <div class="page">
+        <header class="hero">
+            <div>
+                <h1>Carlos Marcel Sena Rios</h1>
+                <p class="role">Desenvolvedor Full Stack Senior | Tech Lead | Arquitetura Web</p>
+                <p class="summary">
+                    Desenvolvedor full stack com mais de 15 anos de experiencia em sistemas web, APIs, portais,
+                    plataformas de treinamento, e-commerce e integracoes. Atua com Node.js, TypeScript, PHP, React,
+                    cloud, bancos SQL/NoSQL e modernizacao de sistemas legados, combinando contribuicao tecnica direta,
+                    lideranca de times pequenos e interlocucao com areas de negocio.
+                </p>
             </div>
+            <ul class="contact" aria-label="Contatos">
+                <li>Sao Paulo, SP</li>
+                <li><a href="mailto:marcelsenarios@gmail.com">marcelsenarios@gmail.com</a></li>
+                <li><a href="tel:+5511951611872">+55 11 95161-1872</a></li>
+                <li><a href="https://linkedin.com/in/carlos-marcel">linkedin.com/in/carlos-marcel</a></li>
+                <li><a href="https://github.com/marcelsenarios">github.com/marcelsenarios</a></li>
+            </ul>
+        </header>
+
+        <div class="content">
+            <aside>
+                <section>
+                    <h2>Competencias</h2>
+                    <ul class="skills">
+                        <li>TypeScript</li>
+                        <li>JavaScript</li>
+                        <li>Node.js</li>
+                        <li>NestJS</li>
+                        <li>Express</li>
+                        <li>PHP 8</li>
+                        <li>CakePHP</li>
+                        <li>Laravel</li>
+                        <li>React</li>
+                        <li>Next.js</li>
+                        <li>WordPress</li>
+                        <li>GraphQL</li>
+                        <li>REST APIs</li>
+                        <li>Kafka</li>
+                        <li>Docker</li>
+                        <li>AWS</li>
+                        <li>Azure</li>
+                        <li>MySQL</li>
+                        <li>PostgreSQL</li>
+                        <li>MongoDB</li>
+                        <li>Redis</li>
+                        <li>Prisma ORM</li>
+                        <li>CI/CD</li>
+                        <li>Scrum</li>
+                        <li>Kanban</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Formacao</h2>
+                    <p><strong>Pos-graduacao em Arquitetura e Desenvolvimento Java</strong><br>Senac, em andamento
+                        desde 06/2025</p>
+                    <p><strong>Pos-graduacao em Engenharia Web</strong><br>Senac, 2016</p>
+                    <p><strong>Analise e Desenvolvimento de Sistemas</strong><br>Centro Universitario Sant'Anna,
+                        2009-2011</p>
+                    <p><strong>Tecnico em Comunicacao Visual</strong><br>ETEC Vila Formosa, 2008-2009</p>
+                    <p><strong>Tecnico em Informatica</strong><br>ETEC Zona Leste, 2005-2006</p>
+                </section>
+
+                <section>
+                    <h2>Certificacoes</h2>
+                    <ul class="compact-list">
+                        <li>Bootcamp Engenheiro(a) de Software Agil, XP Educacao, 2025</li>
+                        <li>Bootcamp Profissional Azure Cloud Computing, XP Educacao, 2024</li>
+                        <li>Bootcamp Arquiteto(a) de Solucoes, XP Educacao, 2023</li>
+                        <li>Bootcamp Profissional AWS Cloud Computing, XP Educacao, 2023</li>
+                        <li>Bootcamp Profissional DevOps, XP Educacao, 2023</li>
+                        <li>Bootcamp Desenvolvedor(a) React, IGTI, 2021</li>
+                        <li>Bootcamp Arquiteto de Software, IGTI, 2020</li>
+                        <li>DevOps Essentials Professional Certificate, CertProf, 2020</li>
+                        <li>Profissional de Privacidade de Dados LGPD, TI Exames, 2020</li>
+                        <li>Scrum Foundation, CertProf, 2020</li>
+                    </ul>
+                </section>
+            </aside>
+
+            <main>
+                <section>
+                    <h2>Experiencia Profissional</h2>
+
+                    <article class="item">
+                        <h3>CRMBonus</h3>
+                        <p class="meta">Desenvolvedor Full Stack | 06/2025 - atual</p>
+                        <ul>
+                            <li>Desenvolvimento e modernizacao de sistemas criticos para o ecossistema de e-commerce,
+                                CRM e campanhas promocionais.</li>
+                            <li>Construcao e refatoracao de APIs RESTful com Node.js, TypeScript e NestJS, com foco em
+                                escalabilidade, performance e manutencao evolutiva.</li>
+                            <li>Participacao em migracoes de sistemas legados PHP/CakePHP para servicos modernos,
+                                microsservicos e arquitetura orientada a eventos.</li>
+                            <li>Implementacao de fluxos assincronos com Kafka, workers e consumers para processamento
+                                distribuido e resiliente.</li>
+                            <li>Atuacao em monorepo com pnpm workspaces, code review, padronizacao tecnica e melhoria
+                                continua da arquitetura.</li>
+                            <li>Desenvolvimento de interfaces e funcionalidades frontend com React, Next.js e
+                                JavaScript/TypeScript moderno.</li>
+                        </ul>
+                        <p class="note">Stack: TypeScript, JavaScript, Node.js, NestJS, Express, PHP 8, CakePHP, React,
+                            Next.js, Kafka, Docker, AWS, GitLab CI/CD, MySQL, PostgreSQL, MongoDB, Redis, Prisma ORM.
+                        </p>
+                    </article>
+
+                    <article class="item">
+                        <h3>SNA - Sindicato Nacional dos Aeronautas</h3>
+                        <p class="meta">Coordenador de Desenvolvimento | 05/2024 - 06/2025</p>
+                        <p class="meta">Analista de Desenvolvimento Full Stack | 07/2023 - 05/2024</p>
+                        <ul>
+                            <li>Lideranca de desenvolvimento e infraestrutura em time enxuto, mantendo atuacao direta
+                                em codigo, sustentacao e arquitetura.</li>
+                            <li>Levantamento de requisitos com stakeholders, traducao de necessidades de negocio em
+                                solucoes tecnicas e priorizacao de entregas.</li>
+                            <li>Definicao de arquitetura, integracoes, boas praticas, seguranca, performance e
+                                sustentacao de sistemas internos e plataformas web.</li>
+                            <li>Desenvolvimento de APIs, plugins, landing pages, formularios, aplicacoes hibridas e
+                                integracoes com sistemas externos.</li>
+                            <li>Administracao de bancos de dados, servidores, WordPress, ambientes cloud e plataformas
+                                de terceiros.</li>
+                        </ul>
+                        <p class="note">Stack: JavaScript, TypeScript, PHP, Node.js, Express, Python, FastAPI, Lumen,
+                            WordPress, React, Next.js, Flutter, React Native, AWS, Docker, MySQL, PostgreSQL, MongoDB.
+                        </p>
+                    </article>
+
+                    <article class="item">
+                        <h3>Olist</h3>
+                        <p class="meta">Analista de Programacao | 12/2021 - 01/2023</p>
+                        <ul>
+                            <li>Atuacao full stack nos times de Growth e Acquisition, desenvolvendo landing pages,
+                                formularios, plugins, APIs e funcionalidades para aquisicao e conversao.</li>
+                            <li>Participacao na migracao do site e blog de WordPress para nova arquitetura com Strapi,
+                                React/Next.js e integracoes via APIs.</li>
+                            <li>Colaboracao em ritos ageis, code review, CI/CD e entregas com times multidisciplinares.
+                            </li>
+                        </ul>
+                        <p class="note">Stack: JavaScript, TypeScript, PHP, Node.js, Express, WordPress, React, Next.js,
+                            NestJS, Strapi, GraphQL, Docker, AWS, GitLab CI/CD, MySQL, PostgreSQL.</p>
+                    </article>
+
+                    <article class="item">
+                        <h3>BRQ Digital Solutions</h3>
+                        <p class="meta">Analista Pleno | 08/2019 - 12/2021</p>
+                        <ul>
+                            <li>Itau: manutencao e evolucao de sistemas de seguranca da informacao, controle de acesso,
+                                conectores IBM Tivoli, relatorios SQL e automacoes em Shell Script.</li>
+                            <li>Instituto Unibanco: desenvolvimento e manutencao de funcionalidades e plugins em
+                                plataforma de treinamentos, integracao de usuarios e geracao de relatorios.</li>
+                            <li>BTG Pactual: desenvolvimento frontend em aplicacao para calculo e gestao de ISSQN,
+                                acompanhando mudancas regulacionais de cobranca por municipio.</li>
+                        </ul>
+                        <p class="note">Stack: PHP, JavaScript, TypeScript, React, Node.js, Moodle, C#, .NET Core,
+                            Docker, Azure, Jira, MySQL, PostgreSQL, Oracle, SQL, Java, Shell Script.</p>
+                    </article>
+
+                    <article class="item">
+                        <h3>Graphis Comunicacao Estrategica</h3>
+                        <p class="meta">Desenvolvedor Full Stack | 02/2013 - 07/2019</p>
+                        <ul>
+                            <li>Desenvolvimento, arquitetura, implantacao e sustentacao do portal de treinamento
+                                e-Sapiens, usado por equipes de vendas e treinamento de empresas como Sanofi, Aché,
+                                Medley, Novo Nordisk, Theraskin e MSD.</li>
+                            <li>Construcao de funcionalidades para RH, PDI, PDCA, relatorios, formularios, quizzes,
+                                cursos interativos, jogos, intranets, aplicativos e experiencias para eventos.</li>
+                            <li>Participacao em reunioes com clientes, levantamento de requisitos, planejamento de
+                                solucoes e entregas ponta a ponta.</li>
+                        </ul>
+                        <p class="note">Stack: PHP, MySQL, JavaScript, jQuery, C#, .NET, Java, AngularJS, Angular,
+                            Node.js, React, Linux, Objective-C, Lua, Unity, Laravel, LMS, IMS.</p>
+                    </article>
+
+                    <article class="item">
+                        <h3>Logical Works</h3>
+                        <p class="meta">Analista Pleno | 09/2012 - 02/2013</p>
+                        <ul>
+                            <li>Desenvolvimento e manutencao de sites institucionais, lojas virtuais e sistemas web.
+                            </li>
+                        </ul>
+                        <p class="note">Stack: PHP, MySQL, PostgreSQL, JavaScript, jQuery, Java, C#, .NET, AWS,
+                            Magento, Kohana, CodeIgniter, PrestaShop, WordPress.</p>
+                    </article>
+
+                    <article class="item">
+                        <h3>Imagem Em Alta - Solucoes Iconograficas</h3>
+                        <p class="meta">Analista Pleno | 09/2009 - 07/2012</p>
+                        <ul>
+                            <li>Desenvolvimento e manutencao de sites, lojas virtuais, portais de treinamento, sistemas
+                                de cadastro, gerenciamento de clientes e jogos.</li>
+                            <li>Construcao de loja virtual customizada em PHP, MySQL, HTML, CSS, JavaScript e jQuery,
+                                premiada na Italia.</li>
+                        </ul>
+                        <p class="note">Stack: PHP, MySQL, JavaScript, jQuery, Java, PhoneGap, Flash, ActionScript,
+                            Moodle, WordPress, Joomla, Magento, Drupal, PrestaShop, Zend, LMS, IMS.</p>
+                    </article>
+                </section>
+            </main>
         </div>
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-gtEjrD/SeCtmISkJkNUaaKMoLD0//ElJ19smozuHV6z3Iehds+3Ulb9Bn9Plx0x4"
-        crossorigin="anonymous"></script>
-
 </body>
 
 </html>
