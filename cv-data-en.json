@@ -1,0 +1,286 @@
+
+{
+  "profile": {
+    "name": "Carlos Marcel Sena Rios",
+    "title": "Software Engineer | AI-First Development",
+    "location": "São Paulo, SP",
+    "email": "marcelsenarios@gmail.com",
+    "phone": "+55 11 95161-1872",
+    "linkedin": "https://linkedin.com/in/carlos-marcel",
+    "github": "https://github.com/marcelsenarios",
+    "summary": "Software Engineer with over 17 years of experience in software development, architecture, and modernization of web platforms. Experienced in building scalable applications, REST APIs, system integrations, and distributed solutions. Strong background in Node.js, TypeScript, PHP, React, PostgreSQL, and cloud technologies. Experienced in AI-First Software Development, applying Spec-Driven Development (SDD), OpenSpec, and AI-assisted engineering workflows to improve specification, planning, implementation, and validation. Combines hands-on development, architectural problem-solving, and AI-powered solutions to deliver maintainable, high-performance software aligned with business needs."
+  },
+  "competencies": [
+    {
+      "category": "Backend",
+      "items": [
+        "Node.js",
+        "NestJS",
+        "TypeScript",
+        "PHP 8 (Laravel, CakePHP)",
+        "Python (FastAPI)",
+        "RESTful APIs",
+        "GraphQL"
+      ]
+    },
+    {
+      "category": "Frontend",
+      "items": [
+        "React",
+        "Next.js",
+        "JavaScript (ES6+)",
+        "Tailwind CSS",
+        "Styled Components",
+        "State Management"
+      ]
+    },
+    {
+      "category": "Infrastructure & Data",
+      "items": [
+        "AWS",
+        "Azure",
+        "Docker",
+        "Kafka",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Redis",
+        "Prisma",
+        "CI/CD"
+      ]
+    },
+    {
+      "category": "AI-First Development",
+      "items": [
+        "AI-First Software Development",
+        "Spec-Driven Development (SDD)",
+        "OpenSpec",
+        "AI-Assisted Coding",
+        "AI-Assisted Documentation",
+        "AI-Assisted Testing and Validation",
+        "AI Development Workflows"
+      ]
+    },
+    {
+      "category": "Methodologies & Leadership",
+      "items": [
+        "Technical Leadership",
+        "Agile (Scrum/Kanban)",
+        "Software Architecture",
+        "System Modernization",
+        "Stakeholder Management"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Iventis Tecnologia",
+      "role": "Senior Full Stack Developer",
+      "period": "10/2026 - Present",
+      "description": "Working as a consultant for Publicis on the PulseAI project, contributing to the development, maintenance, and evolution of enterprise applications and AI-powered solutions, using AI-First engineering practices.",
+      "highlights": [
+        "Developing and evolving corporate web applications, delivering new features and improvements aligned with business requirements.",
+        "Building and maintaining backend services, APIs, and integrations between enterprise systems.",
+        "Implementing AI-powered features focused on data analysis, information processing, and actionable insights.",
+        "Applying Spec-Driven Development (SDD) and OpenSpec to structure requirements, define implementation plans, and guide AI-assisted software development.",
+        "Adopting AI-First workflows to support coding, documentation, problem-solving, and validation throughout the development lifecycle.",
+        "Improving application performance, troubleshooting issues, and maintaining system reliability."
+      ],
+      "stack": [
+        "PHP 8",
+        "Laravel",
+        "JavaScript",
+        "PostgreSQL",
+        "Redis",
+        "Docker",
+        "Artificial Intelligence",
+        "Spec-Driven Development",
+        "OpenSpec"
+      ]
+    },
+    {
+      "company": "CRMBonus",
+      "role": "Senior Full Stack Developer",
+      "period": "06/2025 - 05/2026",
+      "description": "Contributed to the modernization of critical systems for e-commerce and CRM ecosystems, incorporating AI-assisted development practices into the software engineering workflow.",
+      "highlights": [
+        "Architecting and refactoring high-performance REST APIs using Node.js, TypeScript, and NestJS.",
+        "Managing legacy migration (PHP/CakePHP) to modern microservices and Event-Driven Architecture.",
+        "Implementing resilient asynchronous flows with Kafka for distributed processing.",
+        "Applying Spec-Driven Development (SDD) and OpenSpec to organize technical specifications, implementation planning, and AI-assisted development tasks.",
+        "Using AI-First workflows to accelerate coding, code analysis, documentation, and implementation validation.",
+        "Optimizing development workflows using Monorepos (pnpm) and rigorous Code Review standards.",
+        "Developing modern frontend interfaces with React and Next.js."
+      ],
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "NestJS",
+        "PHP 8",
+        "React",
+        "Kafka",
+        "Docker",
+        "AWS",
+        "Prisma",
+        "Spec-Driven Development",
+        "OpenSpec",
+        "AI-Assisted Development"
+      ]
+    },
+    {
+      "company": "SNA - Sindicato Nacional dos Aeronautas",
+      "role": "Development Coordinator / Lead Developer",
+      "period": "07/2023 - 06/2025",
+      "description": "Led the development and infrastructure team, balancing technical leadership with hands-on software development.",
+      "highlights": [
+        "Translated business requirements from stakeholders into robust technical solutions and architectures.",
+        "Defined development best practices focused on security, performance, and scalability.",
+        "Developed custom integrations, APIs, and web applications.",
+        "Managed cloud environments (AWS) and SQL/NoSQL databases.",
+        "Coordinated development activities and supported the technical evolution of internal platforms.",
+        "Explored AI-assisted software development tools and emerging AI-First practices to support coding, technical research, and development productivity."
+      ],
+      "stack": [
+        "JavaScript",
+        "TypeScript",
+        "Node.js",
+        "PHP",
+        "Python",
+        "FastAPI",
+        "React",
+        "Next.js",
+        "AWS",
+        "Docker",
+        "AI-Assisted Development"
+      ]
+    },
+    {
+      "company": "Olist",
+      "role": "Programming Analyst",
+      "period": "12/2021 - 01/2023",
+      "description": "Full Stack Developer in Growth and Acquisition teams, focusing on conversion, performance, and digital experiences.",
+      "highlights": [
+        "Migrated legacy WordPress sites to a modern Headless CMS architecture (Strapi + React/Next.js).",
+        "Developed high-performance landing pages, plugins, and APIs for customer acquisition.",
+        "Collaborated in a fast-paced agile environment with a strong focus on CI/CD and code quality."
+      ],
+      "stack": [
+        "TypeScript",
+        "PHP",
+        "Node.js",
+        "React",
+        "Next.js",
+        "Strapi",
+        "GraphQL",
+        "AWS",
+        "GitLab CI/CD"
+      ]
+    },
+    {
+      "company": "BRQ Digital Solutions",
+      "role": "Mid-level Developer",
+      "period": "08/2019 - 12/2021",
+      "description": "Worked on technology projects for major financial institutions (Itaú and BTG Pactual) and social initiatives (Instituto Unibanco).",
+      "highlights": [
+        "Evolved Information Security and Access Control systems using IBM Tivoli and SQL automation.",
+        "Maintained training platforms (Moodle) and generated complex data reports.",
+        "Developed frontend applications for tax management (ISSQN) for BTG Pactual."
+      ],
+      "stack": [
+        "PHP",
+        "JavaScript",
+        "React",
+        "Node.js",
+        ".NET Core",
+        "Azure",
+        "Docker",
+        "PostgreSQL",
+        "Oracle"
+      ]
+    },
+    {
+      "company": "Graphis Comunicação Estratégica",
+      "role": "Full Stack Developer",
+      "period": "02/2013 - 07/2019",
+      "description": "End-to-end development of the e-Sapiens corporate training platform for leading pharmaceutical companies.",
+      "highlights": [
+        "Architected and deployed LMS platforms used by Sanofi, Aché, and Medley.",
+        "Developed modules for HR, PDI/PDCA, interactive reports, and gamified quizzes.",
+        "Managed the full software lifecycle, from client requirements to server maintenance."
+      ],
+      "stack": [
+        "PHP",
+        "Laravel",
+        "MySQL",
+        "JavaScript",
+        "AngularJS",
+        "Node.js",
+        "Linux",
+        "Unity"
+      ]
+    },
+    {
+      "company": "Logical Works",
+      "role": "Mid-level Analyst",
+      "period": "09/2012 - 02/2013",
+      "description": "Development and maintenance of e-commerce and institutional websites.",
+      "highlights": [
+        "Built and maintained Magento and WordPress websites."
+      ],
+      "stack": [
+        "PHP",
+        "MySQL",
+        "Magento",
+        "WordPress"
+      ]
+    },
+    {
+      "company": "Imagem Em Alta",
+      "role": "Mid-level Analyst",
+      "period": "09/2009 - 07/2012",
+      "description": "Full Stack development for corporate training platforms and custom e-commerce solutions.",
+      "highlights": [
+        "Developed a custom award-winning e-commerce platform.",
+        "Worked with Moodle and various CMS integrations."
+      ],
+      "stack": [
+        "PHP",
+        "MySQL",
+        "ActionScript",
+        "Moodle",
+        "WordPress"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Postgraduate Degree in Software Engineering with Artificial Intelligence",
+      "institution": "Anhanguera",
+      "period": "09/2026 - 07/2027"
+    },
+    {
+      "degree": "Postgraduate Degree in Software Architecture",
+      "institution": "FIAP",
+      "period": "06/2025 - 12/2026"
+    },
+    {
+      "degree": "Postgraduate Degree in Web Engineering",
+      "institution": "Senac",
+      "period": "01/2016 - 12/2016"
+    },
+    {
+      "degree": "Associate Degree in Systems Analysis and Development",
+      "institution": "Centro Universitário Sant'Anna",
+      "period": "09/2009 - 07/2011"
+    }
+  ],
+  "certifications": [
+    "Bootcamp Agile Software Engineer - XP Educação (2025)",
+    "Bootcamp Azure Cloud Computing Professional - XP Educação (2024)",
+    "Bootcamp Solution Architect - XP Educação (2023)",
+    "Bootcamp AWS Cloud Computing Professional - XP Educação (2023)",
+    "Bootcamp React Developer - IGTI (2021)",
+    "Bootcamp Software Architect - IGTI (2020)",
+    "DevOps Essentials Professional Certificate (2020)"
+  ]
+}
